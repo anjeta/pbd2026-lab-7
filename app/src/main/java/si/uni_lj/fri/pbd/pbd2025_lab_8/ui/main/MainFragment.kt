@@ -62,35 +62,19 @@ class MainFragment : Fragment() {
             if (name != "" && quantity != "") {
                 // TODO: create a new Product with name and quantity,
                 //  insert it in mViewModel and call clearFields()
-                val product = Product()
-                product.name = name
-                product.quantity = quantity.toInt()
-                mViewModel?.insertProduct(product)
-                clearFields()
+                
             } else {
                 productId?.text = "Incomplete information"
             }
         }
         findButton.setOnClickListener {
             // TODO: call mViewModel.findProduct with the name a user set in productName
-            val name = productName?.text.toString()
-            if (name != "") {
-                mViewModel?.findProduct(name)
-                clearFields()
-            } else {
-                productId?.text = "Incomplete information"
-            }
+            
 
         }
         deleteButton.setOnClickListener {
             // TODO: call mViewModel.deleteProducts with the name a user set in productName and then call clearFields()
-            val name = productName?.text.toString()
-            if (name != "") {
-                mViewModel?.deleteProduct(name)
-                clearFields()
-            } else {
-                productId?.text = "Incomplete information"
-            }
+            
 
         }
     }
@@ -98,21 +82,11 @@ class MainFragment : Fragment() {
     private fun observerSetup() {
 
         // TODO: set observer for mViewModel.allProducts
-        mViewModel?.allProducts?.observe(viewLifecycleOwner) { products ->
-            adapter?.setProductList(products)
-        }
+        
 
 
         // TODO: set observer for mViewModel.searchResults
-        mViewModel?.searchResults?.observe(viewLifecycleOwner) { products ->
-            if (products.isNotEmpty()) {
-                productId?.text = String.format(Locale.US, "%d", products[0].id)
-                productName?.setText(products[0].name)
-                productQuantity?.setText(String.format(Locale.US, "%d", products[0].quantity))
-            } else {
-                productId?.text = "No Match"
-            }
-        }
+        
 
     }
 
