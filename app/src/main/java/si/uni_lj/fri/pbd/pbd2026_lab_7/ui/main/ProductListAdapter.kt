@@ -1,12 +1,12 @@
-package si.uni_lj.fri.pbd.pbd2025_lab_8.ui.main
+package si.uni_lj.fri.pbd.pbd2026_lab_7.ui.main
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import si.uni_lj.fri.pbd.pbd2025_lab_8.Product
-import si.uni_lj.fri.pbd.pbd2025_lab_8.R
+import si.uni_lj.fri.pbd.pbd2026_lab_7.Product
+import si.uni_lj.fri.pbd.pbd2026_lab_7.R
 
 class ProductListAdapter(private val productItemLayout: Int) : RecyclerView.Adapter<ProductListAdapter.ViewHolder>() {
     private var productList: List<Product>? = null

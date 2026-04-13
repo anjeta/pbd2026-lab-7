@@ -1,4 +1,4 @@
-package si.uni_lj.fri.pbd.pbd2025_lab_8
+package si.uni_lj.fri.pbd.pbd2026_lab_7
 
 import android.app.Application
 import androidx.lifecycle.LiveData

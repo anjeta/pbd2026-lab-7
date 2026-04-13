@@ -1,12 +1,9 @@
-package si.uni_lj.fri.pbd.pbd2025_lab_8
+package si.uni_lj.fri.pbd.pbd2026_lab_7
 
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import si.uni_lj.fri.pbd.pbd2025_lab_8.databinding.ActivityMainBinding
-import si.uni_lj.fri.pbd.pbd2025_lab_8.ui.main.MainFragment
+import si.uni_lj.fri.pbd.pbd2026_lab_7.databinding.ActivityMainBinding
+import si.uni_lj.fri.pbd.pbd2026_lab_7.ui.main.MainFragment
 
 
 class MainActivity : AppCompatActivity() {

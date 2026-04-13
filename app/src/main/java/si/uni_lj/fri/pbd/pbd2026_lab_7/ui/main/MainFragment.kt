@@ -1,19 +1,17 @@
-package si.uni_lj.fri.pbd.pbd2025_lab_8.ui.main
+package si.uni_lj.fri.pbd.pbd2026_lab_7.ui.main
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import si.uni_lj.fri.pbd.pbd2025_lab_8.Product
-import si.uni_lj.fri.pbd.pbd2025_lab_8.R
-import si.uni_lj.fri.pbd.pbd2025_lab_8.databinding.MainFragmentBinding
+import si.uni_lj.fri.pbd.pbd2026_lab_7.R
+import si.uni_lj.fri.pbd.pbd2026_lab_7.databinding.MainFragmentBinding
 import java.util.*
 
 

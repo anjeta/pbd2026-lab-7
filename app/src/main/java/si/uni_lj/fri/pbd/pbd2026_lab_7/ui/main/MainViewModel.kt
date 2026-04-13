@@ -1,11 +1,7 @@
-package si.uni_lj.fri.pbd.pbd2025_lab_8.ui.main
+package si.uni_lj.fri.pbd.pbd2026_lab_7.ui.main
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
-import androidx.lifecycle.MutableLiveData
-import androidx.lifecycle.LiveData
-import si.uni_lj.fri.pbd.pbd2025_lab_8.ProductRepository
-import si.uni_lj.fri.pbd.pbd2025_lab_8.Product
 
 
 class MainViewModel(application: Application?) : AndroidViewModel(application!!) {

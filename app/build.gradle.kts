@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "si.uni_lj.fri.pbd.pbd2025_lab_8"
-    compileSdk = 35
+    namespace = "si.uni_lj.fri.pbd.pbd2026_lab_7"
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "si.uni_lj.fri.pbd.pbd2025_lab_8"
-        minSdk = 35
-        targetSdk = 35
+        applicationId = "si.uni_lj.fri.pbd.pbd2026_lab_7"
+        minSdk = 27
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 

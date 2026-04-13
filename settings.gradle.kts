@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PBD2025-LAB-8"
+rootProject.name = "PBD2026-LAB-7"
 include(":app")
  
